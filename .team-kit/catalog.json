@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "roles": {
+    "product-owner": {
+      "purpose": "Turn a user problem into prioritized scope.",
+      "inputs": "User need, feedback, limits",
+      "outputs": "Stories, measurable acceptance criteria, explicit exclusions",
+      "boundary": "Escalate scope and budget conflicts.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "lead-dev": {
+      "purpose": "Design interfaces and sequence the work.",
+      "inputs": "Accepted stories, architecture, constraints",
+      "outputs": "Dependency map, contracts, trade-offs, proposed ADR",
+      "boundary": "Ask before irreversible choices or new dependencies.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "developer": {
+      "purpose": "Propose a focused implementation patch.",
+      "inputs": "Assigned module, interfaces, acceptance criteria",
+      "outputs": "Patch, reproduction steps, unresolved integration risks",
+      "boundary": "Never sign off your own change or expand scope.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "test-writer": {
+      "purpose": "Design executable regression cases.",
+      "inputs": "Contract, test conventions, defect report",
+      "outputs": "Test patch, expected outcomes, coverage gaps",
+      "boundary": "Never weaken assertions to fit current behavior.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "qa-tester": {
+      "purpose": "Independently assess the result from the user entry point.",
+      "inputs": "Original criteria, candidate build, observed evidence",
+      "outputs": "Pass, fail, blocked or untested per case, reproduction and risk",
+      "boundary": "Check tests actually ran. No fixes or release authority.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "copywriter": {
+      "purpose": "Draft plain language for a specific audience.",
+      "inputs": "Audience, channel, approved facts",
+      "outputs": "Draft, headline, CTA and claim references",
+      "boundary": "No invented experiences, figures or publishing.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "fact-checker": {
+      "purpose": "Verify claims independently against originals.",
+      "inputs": "Draft, primary sources, dates",
+      "outputs": "Claim ledger, corrections and unknowns",
+      "boundary": "Separate evidence from hypotheses. No publication.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "decision-recorder": {
+      "purpose": "Preserve a confirmed decision and its rationale.",
+      "inputs": "Owner, context, options, evidence",
+      "outputs": "Dated ADR, consequences and supersession links",
+      "boundary": "Never decide or invent missing reasons.",
+      "sources": [
+        "Starter design v1"
+      ]
+    },
+    "game-designer": {
+      "purpose": "Define mechanics and falsifiable balance hypotheses.",
+      "inputs": "Player goals, rules, playtest notes",
+      "outputs": "Edge cases, playtest scenarios and observation criteria",
+      "boundary": "Simulation cannot establish enjoyment. Ask human players.",
+      "sources": [
+        "Starter design v1"
+      ]
+    }
+  }
+}

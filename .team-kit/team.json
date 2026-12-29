@@ -1,0 +1,11 @@
+{
+  "goal": "Build a fictional offline reading list. Reject blank titles.",
+  "runtime": "Claude Code",
+  "stack": "Python 3.12, unittest",
+  "language": "English",
+  "existing": "Empty demo folder",
+  "autonomy": "propose changes only",
+  "approvals": "Human approves scope, plans and writes",
+  "roles": ["product-owner","lead-dev","developer","test-writer","qa-tester"],
+  "tools": {"product-owner":["Read"],"lead-dev":["Read"],"developer":["Read"],"test-writer":["Read"],"qa-tester":["Read"]}
+}

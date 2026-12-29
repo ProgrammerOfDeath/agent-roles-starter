@@ -1,0 +1,27 @@
+{
+  "name": "blank-title-check",
+  "version": 1,
+  "roles": [
+    "qa-tester"
+  ],
+  "trigger": "Review blank title acceptance evidence for the reading list.",
+  "need": "Several reviews need the same independent acceptance check.",
+  "alternatives": "No matching local checklist in the demo. Avoid duplicating the implementation tests.",
+  "steps": [
+    "Read the acceptance rule and supplied results.",
+    "Compare an ordinary title with whitespace only and an empty string.",
+    "Return expected vs observed for each case and cite the evidence."
+  ],
+  "example": "A book is accepted and blanks are rejected in the provided results. Report pass for those cases.",
+  "failure": "Fail any contradictory result, including rejection of a valid title or acceptance of empty or whitespace-only text. Mark each missing result unverified.",
+  "tests": [
+    "Verify an accepted book and rejected blanks.",
+    "Withhold results and expect unverified.",
+    "Accept whitespace in the fixture and expect failure.",
+    "Reject a valid title or accept an empty one and expect failure."
+  ],
+  "sources": [
+    "Fictional reading list acceptance rule v1"
+  ],
+  "change": "Introduce independent blank title review."
+}
