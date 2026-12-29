@@ -53,7 +53,11 @@ The human invokes the two management skills under `.claude/skills/`. Both use `d
 
 Preload is not an access control list. Other contexts with the Skill tool may still invoke a procedure. The generated roles explicitly list Read and optionally requested Glob or Grep. They omit Skill, Agent, Bash, Edit and Write. They propose patches and test cases. The main session or a human must apply changes and run checks with appropriate permissions. Read access can still expose sensitive files. Check the actual runtime, visible skills, project policies and tool list. The manager does not modify settings or choose a model.
 
-Existing CLAUDE.md, TEAM.md, indexes and handoff notes are preserved. Check every PRESERVE line and reconcile instructions yourself. When using [Agent Memory Starter](https://github.com/ProgrammerOfDeath/agent-memory-starter), reuse its indexes. If the equivalent indexes live elsewhere, reconcile paths in a scratch copy before applying. Avoid parallel histories. Manual edits to generated roles, skills or registry may block updates. Treat the manager and registry as trusted code. Work offline in a private snapshot, avoid simultaneous writers and inspect changes before committing. Ordinary file errors trigger a best-effort rollback. Restore from backup after interruption or a failed rollback.
+Existing CLAUDE.md, TEAM.md, indexes and handoff notes are preserved. Check every PRESERVE line and reconcile instructions yourself. When using [Agent Memory Starter](https://github.com/ProgrammerOfDeath/agent-memory-starter), reuse its indexes.
+
+If setup preserves your existing CLAUDE.md, add: `Before assigning work, read the [director agreement](TEAM.md).` Keep your existing active-work and decision links.
+
+If the equivalent indexes live elsewhere, reconcile paths in a scratch copy before applying. Avoid parallel histories. Manual edits to generated roles, skills or registry may block updates. Treat the manager and registry as trusted code. Work offline in a private snapshot, avoid simultaneous writers and inspect changes before committing. Ordinary file errors trigger a best-effort rollback. Restore from backup after interruption or a failed rollback.
 
 ## Runtime acceptance check
 
